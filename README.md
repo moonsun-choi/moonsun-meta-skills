@@ -28,13 +28,13 @@ blueprint  →  deep-dive  →  [구현]  →  autoresearch  →  reflect
 
 **macOS / Linux**
 ```bash
-git clone https://github.com/<your-username>/moonsun-meta-skills.git
+git clone https://github.com/moonsun-choi/moonsun-meta-skills.git
 cp -R moonsun-meta-skills/.claude/skills/* ~/.claude/skills/
 ```
 
 **Windows (PowerShell)**
 ```powershell
-git clone https://github.com/<your-username>/moonsun-meta-skills.git
+git clone https://github.com/moonsun-choi/moonsun-meta-skills.git
 Copy-Item -Recurse moonsun-meta-skills\.claude\skills\* $HOME\.claude\skills\
 ```
 
